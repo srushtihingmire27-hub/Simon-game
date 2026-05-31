@@ -1,0 +1,35 @@
+h1,h3{
+    text-align: center;
+}
+.btn{
+    width: 200px;
+    height: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 25px;
+}
+.btnss{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+
+}
+.olive{
+    background-color: rgb(134, 134, 20);
+}
+.red{
+    background-color: rgb(136, 59, 59);
+}
+.purple{
+    background-color: rgb(126, 126, 212);
+    opacity: .9;
+}
+.pink{
+    background-color: rgb(194, 81, 100);
+}
+.flash{
+    background-color: white;
+}
+.userfl{
+    background-color: red;
+}
